@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import portrait from './images/adrien-navarre.png';
+import portrait from './images/adrien-navarre.webp';
 import tickertrendsLogo from './images/tickertrends.svg';
 import anantakLogo from './images/anantak-logo.png';
 import kilonovaLogo from './images/kilonova-logo.svg';
@@ -104,12 +104,12 @@ function App() {
           <div className="hero-grid">
             <h1 id="hero-title">Adrien Navarre.<br /><span>Building TickerTrends.</span></h1>
             <div className="portrait-frame hero-portrait">
-              <img className="portrait" src={portrait} alt="Adrien Navarre" width="512" height="512" />
+              <img className="portrait" src={portrait} alt="Adrien Navarre" width="512" height="512" fetchpriority="high" />
               <PortraitOrnament />
               <span className="portrait-seal"><Monogram /></span>
             </div>
             <div className="hero-bottom">
-              <p>Technical founder working across financial markets, software, and robotics.</p>
+              <p>I’m the founder and CEO of TickerTrends, where we use alternative data to track demand and forecast company KPIs.</p>
               <a className="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
             </div>
           </div>
@@ -150,12 +150,12 @@ function App() {
               <span className="experience-status">Current</span>
             </article>
             <article className="experience">
-              <span className="experience-logo experience-logo--anantak"><img src={anantakLogo} alt="" /></span>
+              <span className="experience-logo experience-logo--anantak"><img src={anantakLogo} alt="" loading="lazy" /></span>
               <div><h3>Anantak Robotics</h3><p>Project Manager · Robotics Engineer</p></div>
               <span className="experience-status">Previously</span>
             </article>
             <article className="experience">
-              <span className="experience-logo experience-logo--kilonova"><img src={kilonovaLogo} alt="" /></span>
+              <span className="experience-logo experience-logo--kilonova"><img src={kilonovaLogo} alt="" loading="lazy" /></span>
               <div><h3>Kilonova Ventures</h3><p>Analyst</p></div>
               <span className="experience-status">Previously</span>
             </article>
@@ -169,7 +169,7 @@ function App() {
             <p>Later, while I was studying computer science, I was also working full-time as a software engineer in robotics and machine learning. I would take classes in the morning, work at the robotics company, and then drive to my TickerTrends office around 6 or 7 p.m. and work until midnight or 1 a.m. It was a very extreme setup, but it was also clear to me that this was the company I wanted to build.</p>
             <p>Once I went full-time, it still took us about a year and a half to find the part of the business that could really scale. That period was mostly feedback and iteration. As more people used the software, we got better information about what they wanted, which ideas were working, and where we should direct our effort. We still operate that way today. The goal is to keep those cycles as fast as possible so that every improvement gives us information for the next one.</p>
             <p>That also affects the kinds of problems we choose to work on. We will often test questions that look extremely difficult, or maybe even impossible, because the way we approach those problems is part of what gives us an advantage. The willingness to enter areas others dismiss, learn from them quickly, and keep going compounds over time.</p>
-            <a className="text-link" href="https://www.thestockthoughts.com/p/a-conversation-with-adrien-navarre" target="_blank" rel="noopener noreferrer">Read the full conversation <Arrow /></a>
+            <a className="text-link" href="https://www.thestockthoughts.com/p/a-conversation-with-adrien-navarre" target="_blank" rel="noopener noreferrer">Read the Stock Thoughts interview <Arrow /></a>
           </div>
           <div className="story-art"><NautilusStudy /></div>
         </section>

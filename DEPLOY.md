@@ -78,3 +78,8 @@ Simply run `npm run deploy` again to update your live site with new changes
 5. Deploy: `npm run deploy`
 
 Note: The `deploy` command handles the build automatically via the `predeploy` script.
+
+The production build prerenders the portfolio as static HTML and omits its React
+entry scripts. Navigation and contact links use native HTML. If a future change
+needs client-side interactivity, update `scripts/prerender.cjs` to retain the
+React entry scripts and render hydratable markup again.
